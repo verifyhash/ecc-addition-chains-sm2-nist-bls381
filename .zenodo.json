@@ -1,0 +1,23 @@
+{
+  "title": "Constant-Time Addition Chains for BLS12-381 (p - 11)/16, SM2 (sm2p256v1), and NIST P-192 / P-224 / P-521 Scalar Inversion",
+  "upload_type": "software",
+  "description": "Verified constant-time addition chains (.acc schedules and 0-indexed step tables) with a standalone zero-dependency Python verifier for five elliptic-curve exponentiations: BLS12-381 Fp (p - 11)/16 (440 ops = 376S + 64M vs mmcloughlin/addchain v0.4.0 446 ops), SM2 sm2p256v1 scalar inversion n - 2 (290 ops = 255S + 35M vs addchain 294 ops), NIST P-192 secp192r1 scalar inversion n - 2 (219 ops = 191S + 28M vs addchain 221 ops), NIST P-224 secp224r1 scalar inversion n - 2 (252 ops = 222S + 30M vs addchain 255 ops), plus an MIT-licensed NIST P-521 secp521r1 scalar inversion chain (565 ops = 517S + 48M vs addchain 583 ops; noting Brian Smith's shorter 563-op chain on additionchains.com). None of the lengths is proved optimal.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "keywords": [
+    "addition chains",
+    "elliptic curve cryptography",
+    "BLS12-381",
+    "SM2",
+    "NIST P-192",
+    "NIST P-224",
+    "NIST P-521",
+    "constant-time inversion"
+  ],
+  "license": "mit",
+  "version": "1.0.0"
+}

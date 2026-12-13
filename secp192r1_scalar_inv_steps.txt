@@ -1,0 +1,221 @@
+# NIST P-192 (secp192r1) Scalar Inversion (n - 2) — VerifyHash (https://verifyhash.com)
+# Format: <step_index> <i_idx> <j_idx>   # a[step] = a[i] + a[j], starting from a[0] = 1
+  1   0   0   # S: 2
+  2   1   1   # S: 4
+  3   2   2   # S: 8
+  4   3   0   # M: 9
+  5   4   4   # S: 18
+  6   4   5   # M: 27
+  7   0   5   # M: 19
+  8   6   6   # S: 54
+  9   8   4   # M: 63
+ 10   9   9   # S: 126
+ 11  10  10   # S: 252
+ 12  11  11   # S: 504
+ 13  12  12   # S: 1008
+ 14  13  13   # S: 2016
+ 15  14  14   # S: 4032
+ 16  15   9   # M: 4095
+ 17  16  16   # S: 8190
+ 18  17  17   # S: 16380
+ 19  18  18   # S: 32760
+ 20  19  19   # S: 65520
+ 21  20  20   # S: 131040
+ 22  21  21   # S: 262080
+ 23  22  22   # S: 524160
+ 24  23  23   # S: 1048320
+ 25  24  24   # S: 2096640
+ 26  25  25   # S: 4193280
+ 27  26  26   # S: 8386560
+ 28  27  27   # S: 16773120
+ 29  28  16   # M: 16777215
+ 30  29  29   # S: 33554430
+ 31  30  30   # S: 67108860
+ 32  31  31   # S: 134217720
+ 33  32  32   # S: 268435440
+ 34  33  33   # S: 536870880
+ 35  34  34   # S: 1073741760
+ 36  35  35   # S: 2147483520
+ 37  36  36   # S: 4294967040
+ 38  37  37   # S: 0x1fffffe00
+ 39  38  38   # S: 0x3fffffc00
+ 40  39  39   # S: 0x7fffff800
+ 41  40  40   # S: 0xffffff000
+ 42  41  16   # M: 0xfffffffff
+ 43  42  42   # S: 0x1ffffffffe
+ 44  43  43   # S: 0x3ffffffffc
+ 45  44  44   # S: 0x7ffffffff8
+ 46  45  45   # S: 0xfffffffff0
+ 47  46  46   # S: 0x1ffffffffe0
+ 48  47  47   # S: 0x3ffffffffc0
+ 49  48  48   # S: 0x7ffffffff80
+ 50  49  49   # S: 0xfffffffff00
+ 51  50  50   # S: 0x1ffffffffe00
+ 52  51  51   # S: 0x3ffffffffc00
+ 53  52  52   # S: 0x7ffffffff800
+ 54  53  53   # S: 0xfffffffff000
+ 55  54  16   # M: 0xffffffffffff
+ 56  55  55   # S: 0x1fffffffffffe
+ 57  56  56   # S: 0x3fffffffffffc
+ 58  57  57   # S: 0x7fffffffffff8
+ 59  58  58   # S: 0xffffffffffff0
+ 60  59  59   # S: 0x1fffffffffffe0
+ 61  60  60   # S: 0x3fffffffffffc0
+ 62  61  61   # S: 0x7fffffffffff80
+ 63  62  62   # S: 0xffffffffffff00
+ 64  63  63   # S: 0x1fffffffffffe00
+ 65  64  64   # S: 0x3fffffffffffc00
+ 66  65  65   # S: 0x7fffffffffff800
+ 67  66  66   # S: 0xffffffffffff000
+ 68  67  16   # M: 0xfffffffffffffff
+ 69  68  68   # S: 0x1ffffffffffffffe
+ 70  69  69   # S: 0x3ffffffffffffffc
+ 71  70  70   # S: 0x7ffffffffffffff8
+ 72  71  71   # S: 0xfffffffffffffff0
+ 73  72  72   # S: 0x1ffffffffffffffe0
+ 74  73  73   # S: 0x3ffffffffffffffc0
+ 75  74  74   # S: 0x7ffffffffffffff80
+ 76  75  75   # S: 0xfffffffffffffff00
+ 77  76  76   # S: 0x1ffffffffffffffe00
+ 78  77  77   # S: 0x3ffffffffffffffc00
+ 79  78  78   # S: 0x7ffffffffffffff800
+ 80  79  79   # S: 0xfffffffffffffff000
+ 81  80  16   # M: 0xffffffffffffffffff
+ 82  81  81   # S: 0x1fffffffffffffffffe
+ 83  82  82   # S: 0x3fffffffffffffffffc
+ 84  83  83   # S: 0x7fffffffffffffffff8
+ 85  84  84   # S: 0xffffffffffffffffff0
+ 86  85  85   # S: 0x1fffffffffffffffffe0
+ 87  86  86   # S: 0x3fffffffffffffffffc0
+ 88  87  87   # S: 0x7fffffffffffffffff80
+ 89  88  88   # S: 0xffffffffffffffffff00
+ 90  89  89   # S: 0x1fffffffffffffffffe00
+ 91  90  90   # S: 0x3fffffffffffffffffc00
+ 92  91  91   # S: 0x7fffffffffffffffff800
+ 93  92  92   # S: 0xffffffffffffffffff000
+ 94  93  16   # M: 0xfffffffffffffffffffff
+ 95  94  94   # S: 0x1ffffffffffffffffffffe
+ 96  95  95   # S: 0x3ffffffffffffffffffffc
+ 97  96  96   # S: 0x7ffffffffffffffffffff8
+ 98  97  97   # S: 0xfffffffffffffffffffff0
+ 99  98  98   # S: 0x1ffffffffffffffffffffe0
+100  99  99   # S: 0x3ffffffffffffffffffffc0
+101 100 100   # S: 0x7ffffffffffffffffffff80
+102 101 101   # S: 0xfffffffffffffffffffff00
+103 102 102   # S: 0x1ffffffffffffffffffffe00
+104 103 103   # S: 0x3ffffffffffffffffffffc00
+105 104 104   # S: 0x7ffffffffffffffffffff800
+106 105 105   # S: 0xfffffffffffffffffffff000
+107 106  16   # M: 0xffffffffffffffffffffffff
+108 107 107   # S: 0x1fffffffffffffffffffffffe
+109 108 108   # S: 0x3fffffffffffffffffffffffc
+110 109 109   # S: 0x7fffffffffffffffffffffff8
+111 110 110   # S: 0xffffffffffffffffffffffff0
+112 111 111   # S: 0x1fffffffffffffffffffffffe0
+113 112   7   # M: 0x1ffffffffffffffffffffffff3
+114 113 113   # S: 0x3fffffffffffffffffffffffe6
+115 114 114   # S: 0x7fffffffffffffffffffffffcc
+116 115 115   # S: 0xffffffffffffffffffffffff98
+117 116 116   # S: 0x1ffffffffffffffffffffffff30
+118 117 117   # S: 0x3fffffffffffffffffffffffe60
+119 118 118   # S: 0x7fffffffffffffffffffffffcc0
+120 119   4   # M: 0x7fffffffffffffffffffffffcc9
+121 120 120   # S: 0xffffffffffffffffffffffff992
+122 121 121   # S: 0x1ffffffffffffffffffffffff324
+123 122 122   # S: 0x3fffffffffffffffffffffffe648
+124 123 123   # S: 0x7fffffffffffffffffffffffcc90
+125 124 124   # S: 0xffffffffffffffffffffffff9920
+126 125   9   # M: 0xffffffffffffffffffffffff995f
+127 126 126   # S: 0x1ffffffffffffffffffffffff32be
+128 127 127   # S: 0x3fffffffffffffffffffffffe657c
+129 128 128   # S: 0x7fffffffffffffffffffffffccaf8
+130 129 129   # S: 0xffffffffffffffffffffffff995f0
+131 130 130   # S: 0x1ffffffffffffffffffffffff32be0
+132 131  16   # M: 0x1ffffffffffffffffffffffff33bdf
+133 132 132   # S: 0x3fffffffffffffffffffffffe677be
+134 133 133   # S: 0x7fffffffffffffffffffffffccef7c
+135 134 134   # S: 0xffffffffffffffffffffffff99def8
+136 135 135   # S: 0x1ffffffffffffffffffffffff33bdf0
+137 136 136   # S: 0x3fffffffffffffffffffffffe677be0
+138 137 137   # S: 0x7fffffffffffffffffffffffccef7c0
+139 138 138   # S: 0xffffffffffffffffffffffff99def80
+140 139 139   # S: 0x1ffffffffffffffffffffffff33bdf00
+141 140 140   # S: 0x3fffffffffffffffffffffffe677be00
+142 141 141   # S: 0x7fffffffffffffffffffffffccef7c00
+143 142   6   # M: 0x7fffffffffffffffffffffffccef7c1b
+144 143 143   # S: 0xffffffffffffffffffffffff99def836
+145 144 144   # S: 0x1ffffffffffffffffffffffff33bdf06c
+146 145 145   # S: 0x3fffffffffffffffffffffffe677be0d8
+147 146 146   # S: 0x7fffffffffffffffffffffffccef7c1b0
+148 147 147   # S: 0xffffffffffffffffffffffff99def8360
+149 148   0   # M: 0xffffffffffffffffffffffff99def8361
+150 149 149   # S: 0x1ffffffffffffffffffffffff33bdf06c2
+151 150 150   # S: 0x3fffffffffffffffffffffffe677be0d84
+152 151 151   # S: 0x7fffffffffffffffffffffffccef7c1b08
+153 152 152   # S: 0xffffffffffffffffffffffff99def83610
+154 153 153   # S: 0x1ffffffffffffffffffffffff33bdf06c20
+155 154 154   # S: 0x3fffffffffffffffffffffffe677be0d840
+156 155 155   # S: 0x7fffffffffffffffffffffffccef7c1b080
+157 156 156   # S: 0xffffffffffffffffffffffff99def836100
+158 157 157   # S: 0x1ffffffffffffffffffffffff33bdf06c200
+159 158 158   # S: 0x3fffffffffffffffffffffffe677be0d8400
+160 159   6   # M: 0x3fffffffffffffffffffffffe677be0d841b
+161 160 160   # S: 0x7fffffffffffffffffffffffccef7c1b0836
+162 161 161   # S: 0xffffffffffffffffffffffff99def836106c
+163 162 162   # S: 0x1ffffffffffffffffffffffff33bdf06c20d8
+164 163 163   # S: 0x3fffffffffffffffffffffffe677be0d841b0
+165 164  16   # M: 0x3fffffffffffffffffffffffe677be0d851af
+166 165 165   # S: 0x7fffffffffffffffffffffffccef7c1b0a35e
+167 166 166   # S: 0xffffffffffffffffffffffff99def836146bc
+168 167 167   # S: 0x1ffffffffffffffffffffffff33bdf06c28d78
+169 168   0   # M: 0x1ffffffffffffffffffffffff33bdf06c28d79
+170 169 169   # S: 0x3fffffffffffffffffffffffe677be0d851af2
+171 170 170   # S: 0x7fffffffffffffffffffffffccef7c1b0a35e4
+172 171 171   # S: 0xffffffffffffffffffffffff99def836146bc8
+173 172 172   # S: 0x1ffffffffffffffffffffffff33bdf06c28d790
+174 173 173   # S: 0x3fffffffffffffffffffffffe677be0d851af20
+175 174 174   # S: 0x7fffffffffffffffffffffffccef7c1b0a35e40
+176 175 175   # S: 0xffffffffffffffffffffffff99def836146bc80
+177 176   6   # M: 0xffffffffffffffffffffffff99def836146bc9b
+178 177 177   # S: 0x1ffffffffffffffffffffffff33bdf06c28d7936
+179 178 178   # S: 0x3fffffffffffffffffffffffe677be0d851af26c
+180 179 179   # S: 0x7fffffffffffffffffffffffccef7c1b0a35e4d8
+181 180 180   # S: 0xffffffffffffffffffffffff99def836146bc9b0
+182 181 181   # S: 0x1ffffffffffffffffffffffff33bdf06c28d79360
+183 182 182   # S: 0x3fffffffffffffffffffffffe677be0d851af26c0
+184 183 183   # S: 0x7fffffffffffffffffffffffccef7c1b0a35e4d80
+185 184 184   # S: 0xffffffffffffffffffffffff99def836146bc9b00
+186 185   6   # M: 0xffffffffffffffffffffffff99def836146bc9b1b
+187 186 186   # S: 0x1ffffffffffffffffffffffff33bdf06c28d793636
+188 187 187   # S: 0x3fffffffffffffffffffffffe677be0d851af26c6c
+189 188 188   # S: 0x7fffffffffffffffffffffffccef7c1b0a35e4d8d8
+190 189 189   # S: 0xffffffffffffffffffffffff99def836146bc9b1b0
+191 190 190   # S: 0x1ffffffffffffffffffffffff33bdf06c28d7936360
+192 191 191   # S: 0x3fffffffffffffffffffffffe677be0d851af26c6c0
+193 192   7   # M: 0x3fffffffffffffffffffffffe677be0d851af26c6d3
+194 193 193   # S: 0x7fffffffffffffffffffffffccef7c1b0a35e4d8da6
+195 194 194   # S: 0xffffffffffffffffffffffff99def836146bc9b1b4c
+196 195 195   # S: 0x1ffffffffffffffffffffffff33bdf06c28d79363698
+197 196 196   # S: 0x3fffffffffffffffffffffffe677be0d851af26c6d30
+198 197 197   # S: 0x7fffffffffffffffffffffffccef7c1b0a35e4d8da60
+199 198   4   # M: 0x7fffffffffffffffffffffffccef7c1b0a35e4d8da69
+200 199 199   # S: 0xffffffffffffffffffffffff99def836146bc9b1b4d2
+201 200 200   # S: 0x1ffffffffffffffffffffffff33bdf06c28d7936369a4
+202 201 201   # S: 0x3fffffffffffffffffffffffe677be0d851af26c6d348
+203 202 202   # S: 0x7fffffffffffffffffffffffccef7c1b0a35e4d8da690
+204 203 203   # S: 0xffffffffffffffffffffffff99def836146bc9b1b4d20
+205 204 204   # S: 0x1ffffffffffffffffffffffff33bdf06c28d7936369a40
+206 205 205   # S: 0x3fffffffffffffffffffffffe677be0d851af26c6d3480
+207 206   4   # M: 0x3fffffffffffffffffffffffe677be0d851af26c6d3489
+208 207 207   # S: 0x7fffffffffffffffffffffffccef7c1b0a35e4d8da6912
+209 208 208   # S: 0xffffffffffffffffffffffff99def836146bc9b1b4d224
+210 209 209   # S: 0x1ffffffffffffffffffffffff33bdf06c28d7936369a448
+211 210 210   # S: 0x3fffffffffffffffffffffffe677be0d851af26c6d34890
+212 211 211   # S: 0x7fffffffffffffffffffffffccef7c1b0a35e4d8da69120
+213 212 212   # S: 0xffffffffffffffffffffffff99def836146bc9b1b4d2240
+214 213   9   # M: 0xffffffffffffffffffffffff99def836146bc9b1b4d227f
+215 214 214   # S: 0x1ffffffffffffffffffffffff33bdf06c28d7936369a44fe
+216 215 215   # S: 0x3fffffffffffffffffffffffe677be0d851af26c6d3489fc
+217 216 216   # S: 0x7fffffffffffffffffffffffccef7c1b0a35e4d8da6913f8
+218 217 217   # S: 0xffffffffffffffffffffffff99def836146bc9b1b4d227f0
+219 218   9   # M: 0xffffffffffffffffffffffff99def836146bc9b1b4d2282f

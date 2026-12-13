@@ -1,0 +1,16 @@
+{
+  "verified_at_utc": "2026-12-13T11:00:09Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "mmcloughlin/addchain v0.4.0 (`addchain search`, re-run locally): SM2 n-2 = 294 (253S+41M, also shipped in emmansun/gmsm); P-192 n-2 = 221; P-224 n-2 = 255; BLS12-381 (p-11)/16 = 446 (372S+74M; README says Botan ships this chain). additionchains.com lists no entry for any of these four exponents. For the companion P-521 n-2 chain, the best prior result is Brian Smith's 563-step chain (516S+47M), 22 Nov 2026, on additionchains.com/LargeChains.html. It beats the bundle's 565, and README discloses this explicitly.",
+  "sources_checked": [
+    "https://additionchains.com/LargeChains.html (updated 12 Dec 2026; scalar table lists only P-256/Curve25519/secp256k1/P-384/Ed448/P-521; no SM2, P-192 n, P-224 n, or BLS12-381 (p-11)/16 entry)",
+    "https://additionchains.com/LargeChains/additional-exponents.csv (41 rows; BLS12-381 entries only p-2, (p-3)/4, (p+1)/4, r-2, (t-1)/2, inverse 5th/7th power maps; no (p-11)/16)",
+    "https://briansmith.org/ecc-inversion-addition-chains-01 (secp256k1, P-256, P-384, Curve25519 only; no SM2/P-192/P-224 scalar)",
+    "https://github.com/mmcloughlin/addchain (v0.4.0 run locally: SM2 n-2 = 294, P-192 n-2 = 221, P-224 n-2 = 255, BLS12-381 (p-11)/16 = 446, P-521 n-2 = 583; all match README)",
+    "https://github.com/emmansun/gmsm/blob/main/internal/sm2ec/p256_asm_ord.go (SM2 order inverse: addchain v0.4.0 chain, 253S + 41M = 294)",
+    "https://github.com/openssl/openssl/blob/master/crypto/ec/ecp_sm2p256.c (uses binary inversion, not an addition chain)",
+    "https://eprint.iacr.org/2019/403 (Wahby–Boneh BLS12-381 hash-to-curve; no (p-11)/16 chain length)",
+    "https://eprint.iacr.org/2025/1387 (BLS12 final-exponentiation chains, not comparable)",
+    "https://besthub.dev/articles/constant-time-implementation-and-optimization-of-sm2-finite-field-inversion-d7183350420c (Bilibili SM2 article: about 41M from an addchain-tool chain, not shorter)"
+  ]
+}

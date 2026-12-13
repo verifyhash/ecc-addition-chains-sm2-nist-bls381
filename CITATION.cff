@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use these constant-time elliptic-curve addition chains, please cite this release."
+title: "Constant-Time Addition Chains for BLS12-381 (p - 11)/16, SM2 (sm2p256v1), and NIST P-192 / P-224 / P-521 Scalar Inversion"
+version: "1.0.0"
+date-released: "2026-12-13"
+license: MIT
+authors:
+  - name: "VerifyHash"
+repository-code: "https://github.com/verifyhash/ecc-addition-chains-sm2-nist-bls381"
+keywords:
+  - addition chains
+  - elliptic curve cryptography
+  - BLS12-381
+  - SM2
+  - NIST P-192
+  - NIST P-224
+  - NIST P-521
+  - constant-time modular inversion
+doi: "10.5281/zenodo.25151653"
